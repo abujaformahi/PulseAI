@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller / Distribution / Build
+build/
+dist/
+*.exe
+*.spec
+
+# User local configuration & secrets
+settings.json
+pulse_audit.log
+*.log
+
+# Microsoft Office temporary lock files & caches
+~$*
+*.tmp
+
+# Temporary / helper scripts
+push_result.txt
+push_to_github.bat
+push_now.bat
+gcm.log
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
