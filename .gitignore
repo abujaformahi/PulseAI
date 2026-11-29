@@ -14,9 +14,11 @@ settings.json
 pulse_audit.log
 *.log
 
-# Microsoft Office temporary lock files & caches
+# Microsoft Office temporary lock files, caches & documents
 ~$*
 *.tmp
+*.docx
+*.doc
 
 # Temporary / helper scripts
 push_result.txt
